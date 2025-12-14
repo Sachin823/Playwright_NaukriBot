@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-15T01:29:15 IST" name="Suite" finished-at="2025-12-15T01:29:42 IST" duration-ms="27310">
+    <groups>
+    </groups>
+    <test started-at="2025-12-15T01:29:15 IST" name="Test" finished-at="2025-12-15T01:29:42 IST" duration-ms="27310">
+      <class name="scripts.NaukriUpdateResumeTest">
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:scripts.NaukriUpdateResumeTest@37883b97]" started-at="2025-12-15T01:29:15 IST" name="setup" finished-at="2025-12-15T01:29:30 IST" duration-ms="15307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void scripts.NaukriUpdateResumeTest.updateResumeOnPortal()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="updateResumeOnPortal()[pri:0, instance:scripts.NaukriUpdateResumeTest@37883b97]" started-at="2025-12-15T01:29:30 IST" name="updateResumeOnPortal" finished-at="2025-12-15T01:29:42 IST" duration-ms="11780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateResumeOnPortal -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:scripts.NaukriUpdateResumeTest@37883b97]" started-at="2025-12-15T01:29:42 IST" name="tearDown" finished-at="2025-12-15T01:29:42 IST" duration-ms="194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateResumeOnPortal status=SUCCESS method=NaukriUpdateResumeTest.updateResumeOnPortal()[pri:0, instance:scripts.NaukriUpdateResumeTest@37883b97] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- scripts.NaukriUpdateResumeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

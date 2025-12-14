@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-15T00:56:36 IST" name="Default suite" finished-at="2025-12-15T00:57:04 IST" duration-ms="27591">
+  <suite started-at="2025-12-15T01:27:39 IST" name="Suite" finished-at="2025-12-15T01:28:07 IST" duration-ms="27297">
     <groups>
     </groups>
-    <test started-at="2025-12-15T00:56:36 IST" name="Default test" finished-at="2025-12-15T00:57:04 IST" duration-ms="27591">
+    <test started-at="2025-12-15T01:27:39 IST" name="Test" finished-at="2025-12-15T01:28:07 IST" duration-ms="27297">
       <class name="scripts.NaukriUpdateResumeTest">
-        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T00:56:36 IST" name="setup" finished-at="2025-12-15T00:56:52 IST" duration-ms="15483" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T01:27:39 IST" name="setup" finished-at="2025-12-15T01:27:55 IST" duration-ms="15280" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,11 +18,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="updateResumeOnPortal()[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T00:56:52 IST" name="updateResumeOnPortal" finished-at="2025-12-15T00:57:04 IST" duration-ms="11903" status="PASS">
+        <test-method signature="updateResumeOnPortal()[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T01:27:55 IST" name="updateResumeOnPortal" finished-at="2025-12-15T01:28:06 IST" duration-ms="11788" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- updateResumeOnPortal -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T00:57:04 IST" name="tearDown" finished-at="2025-12-15T00:57:04 IST" duration-ms="176" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:scripts.NaukriUpdateResumeTest@12aba8be]" started-at="2025-12-15T01:28:06 IST" name="tearDown" finished-at="2025-12-15T01:28:07 IST" duration-ms="197" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -34,6 +34,6 @@
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- scripts.NaukriUpdateResumeTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
